@@ -1,0 +1,23 @@
+[tool.poetry]
+name = "omni-scholar-agent"
+version = "0.1.0"
+description = "Python AI 项目 with FastAPI"
+authors = []
+readme = "README.md"
+packages = [{ include = "app" }]
+
+[tool.poetry.dependencies]
+python = ">=3.9,<4.0"
+fastapi = "^0.110.0"
+langchain = "^0.1.15"
+langgraph = "^0.0.47"
+qdrant-client = "^1.8.2"
+python-multipart = "0.0.16"
+pydantic = "1.10.13"
+
+
+[tool.poetry.dev-dependencies]
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
